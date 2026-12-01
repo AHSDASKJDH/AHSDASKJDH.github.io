@@ -619,7 +619,25 @@
     </div>
     <div class="section" id="sponsorItemPool">
         <h2>🎁 赞助道具兑换池</h2>
-        <p class="tip-text">下面为当前可兑换赞助道具清单。</p>
+        <p class="tip-text">请先选择查看的币种，点击“我要兑换”可自动跳转到底部生成指令。</p>
+
+        <!-- 新增的币种切换下拉框 -->
+        <div style="margin: 12px 0; display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <label for="sponsorCoinFilter" style="font-weight: bold; color: #2b5cb8;">查看币种：</label>
+                <select id="sponsorCoinFilter" style="padding: 6px 12px; border-radius: 6px; border: 1px solid #bcd0ee; font-size: 14px; width: 140px;">
+                    <option value="">--请选择币种--</option>
+                    <option value="银币">银币</option>
+                    <option value="金币">金币</option>
+                </select>
+            </div>
+
+            <label style="cursor: pointer; display: flex; align-items: center; color: #555; font-size: 14px;">
+                <input type="checkbox" id="hideEngravingFilter" style="width: 16px; height: 16px; margin-right: 6px; cursor: pointer;" checked>
+                隐藏刻印类道具
+            </label>
+        </div>
+
         <div class="exchange-table-wrap" id="sponsorItemTableWrap">
             <!-- JS动态渲染表格 -->
         </div>
@@ -1105,29 +1123,80 @@
 
     function renderSponsorItemTable(){
         const wrapDom = document.getElementById("sponsorItemTableWrap");
+        const filterSel = document.getElementById("sponsorCoinFilter");
+        const hideEngravingChk = document.getElementById("hideEngravingFilter");
         if(!wrapDom) return;
-        const itemList = (RANK_DATA_INLINE && Array.isArray(RANK_DATA_INLINE.sponsorItems)) ? RANK_DATA_INLINE.sponsorItems : [];
-        if(itemList.length ===0){
-            wrapDom.innerHTML = '<div class="board-empty">暂无赞助道具数据</div>';
+
+        // 获取当前选中的币种
+        const filterCoin = filterSel ? filterSel.value : '';
+
+        // 如果没选币种，直接显示提示，不渲染表格
+        if (!filterCoin) {
+            wrapDom.innerHTML = '<div class="board-empty">请先在上方选择要查看的币种（银币/金币）</div>';
             return;
         }
-        let html = `<table class="exchange-table"><thead><tr><th>道具名称</th><th>俗称</th><th>配图</th><th>兑换币种</th><th>单价</th><th>当前库存</th></tr></thead><tbody>`;
-        for(const it of itemList){
+
+        const hideEngraving = hideEngravingChk ? hideEngravingChk.checked : true;
+
+        const itemList = (RANK_DATA_INLINE && Array.isArray(RANK_DATA_INLINE.sponsorItems)) ? RANK_DATA_INLINE.sponsorItems : [];
+
+        // 1. 根据币种过滤
+        let filteredList = itemList.filter(it => it.coinType === filterCoin);
+
+        // 2. 根据是否隐藏刻印再次过滤
+        if (hideEngraving) {
+            filteredList = filteredList.filter(it => !it.itemName.includes('刻印'));
+        }
+
+        if(filteredList.length === 0){
+            wrapDom.innerHTML = '<div class="board-empty">暂无符合条件的赞助道具数据</div>';
+            return;
+        }
+
+        let html = `<table class="exchange-table"><thead><tr><th>道具名称</th><th>俗称</th><th>配图</th><th>单价</th><th>当前库存</th><th>操作</th></tr></thead><tbody>`;
+        for(const it of filteredList){
             let imgHtml = '';
             const imgName = ITEM_IMAGE_MAP[it.itemName||''];
             if(imgName){ imgHtml = `<img src="img/${escapeHtml(imgName)}" alt="${escapeHtml(it.itemName||'')}">`; }
             const aliasVal = it.alias ?? '';
+
             html += `<tr>
                 <td>${escapeHtml(it.itemName||'')}</td>
                 <td>${escapeHtml(aliasVal)}</td>
                 <td>${imgHtml}</td>
-                <td>${escapeHtml(it.coinType||'')}</td>
                 <td>${fmtItemPrice(it.price)}</td>
                 <td>${escapeHtml(String(it.stock??0))}</td>
+                <td>
+                    <button class="detail-btn" onclick="jumpToExchange('${escapeHtml(it.itemName||'')}')">我要兑换</button>
+                </td>
             </tr>`;
         }
         html += `</tbody></table>`;
         wrapDom.innerHTML = html;
+    }
+
+    // 新增：点击“我要兑换”后的跳转与自动填充逻辑
+    function jumpToExchange(itemName) {
+        // 1. 切换模式到“道具兑换”
+        const modeSel = document.getElementById('cmdModeSel');
+        modeSel.value = 'reqGoods';
+        modeSel.dispatchEvent(new Event('change'));
+
+        // 2. 选中刚点击的道具
+        const itemSel = document.getElementById('gdItemSel');
+        if (itemSel) {
+            itemSel.value = itemName;
+            itemSel.dispatchEvent(new Event('change'));
+        }
+
+        // 3. 平滑滚动到指令生成器
+        document.getElementById('cmdBuilder').scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+        // 4. 延迟一点后，自动把光标聚焦到“兑换QQ”输入框，方便用户直接输入
+        setTimeout(() => {
+            const qqInput = document.getElementById('gdQq');
+            if (qqInput) qqInput.focus();
+        }, 500);
     }
 
     function renderAll() {
@@ -1182,7 +1251,14 @@
             renderItemSelect('gdItemSel');
             renderItemSelect('priceItemSel');
             renderItemSelect('flowItemSel');
-
+            const filterSel = document.getElementById('sponsorCoinFilter');
+            if (filterSel) {
+                filterSel.addEventListener('change', renderSponsorItemTable);
+            }
+            const hideEngravingChk = document.getElementById('hideEngravingFilter');
+            if (hideEngravingChk) {
+                hideEngravingChk.addEventListener('change', renderSponsorItemTable);
+            }
             state.diamond = buildRank({rows: RANK_DATA_INLINE.diamond.rows || []});
             state.silver = buildRank({rows: RANK_DATA_INLINE.silver.rows || []});
             state.gold = buildRank({rows: RANK_DATA_INLINE.gold.rows || []});
