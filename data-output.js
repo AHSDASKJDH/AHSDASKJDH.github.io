@@ -606,7 +606,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 2,
-      "stock": 0
+      "stock": 2
     },
     {
       "itemName": "3星精良虚空力量刻印（4）",
@@ -739,7 +739,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 5,
-      "stock": 3
+      "stock": 2
     },
     {
       "itemName": "稀有小啵咕天赋箱",
@@ -1187,7 +1187,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 2,
-      "stock": 0
+      "stock": 2
     },
     {
       "itemName": "3星精良虚空力量刻印（4）",
