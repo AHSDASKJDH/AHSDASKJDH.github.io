@@ -621,11 +621,11 @@
         <h2>🎁 赞助道具兑换池</h2>
         <p class="tip-text">请先选择查看的币种，点击“我要兑换”可自动跳转到底部生成指令。</p>
 
-        <!-- 新增的币种切换下拉框 -->
         <div style="margin: 12px 0; display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
             <div style="display: flex; align-items: center; gap: 10px;">
                 <label for="sponsorCoinFilter" style="font-weight: bold; color: #2b5cb8;">查看币种：</label>
-                <select id="sponsorCoinFilter" style="padding: 6px 12px; border-radius: 6px; border: 1px solid #bcd0ee; font-size: 14px; width: 140px;">
+                <!-- 增加 onchange 直接触发 -->
+                <select id="sponsorCoinFilter" onchange="renderSponsorItemTable()" style="padding: 6px 12px; border-radius: 6px; border: 1px solid #bcd0ee; font-size: 14px; width: 140px;">
                     <option value="">--请选择币种--</option>
                     <option value="银币">银币</option>
                     <option value="金币">金币</option>
@@ -633,7 +633,8 @@
             </div>
 
             <label style="cursor: pointer; display: flex; align-items: center; color: #555; font-size: 14px;">
-                <input type="checkbox" id="hideEngravingFilter" style="width: 16px; height: 16px; margin-right: 6px; cursor: pointer;" checked>
+                <!-- 增加 onchange 直接触发 -->
+                <input type="checkbox" id="hideEngravingFilter" onchange="renderSponsorItemTable()" style="width: 16px; height: 16px; margin-right: 6px; cursor: pointer;" checked>
                 隐藏刻印类道具
             </label>
         </div>
@@ -1143,9 +1144,9 @@
         // 1. 根据币种过滤
         let filteredList = itemList.filter(it => it.coinType === filterCoin);
 
-        // 2. 根据是否隐藏刻印再次过滤
+        // 2. 根据是否隐藏刻印再次过滤 (👇 这里加上了 (it.itemName || '') 的保护，防止报错)
         if (hideEngraving) {
-            filteredList = filteredList.filter(it => !it.itemName.includes('刻印'));
+            filteredList = filteredList.filter(it => !(it.itemName || '').includes('刻印'));
         }
 
         if(filteredList.length === 0){
