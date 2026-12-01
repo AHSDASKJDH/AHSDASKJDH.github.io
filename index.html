@@ -637,6 +637,7 @@
                 <option value="queryAccount">👤账户查询（查账户/查余额） ⚠️</option>
                 <option value="reqCopy">📝求带副本·发起委托 ⚠️</option>
                 <option value="reqGoods">🎁道具兑换</option>
+                <option value="reqBuy">🛍️发起代购优惠委托 ⚠️</option>
                 <option value="manageCancel">❌取消委托 ⚠️</option>
                 <option value="manageList">📋查询委托列表 ⚠️</option>
                 <option value="manageTake">✅带别人副本·领取报酬 ⚠️</option>
@@ -696,6 +697,28 @@
             <div class="cmd-form-row">
                 <label for="gdRemark">备注(选填)：</label>
                 <input type="text" id="gdRemark" placeholder="补充备注信息，留空可不填">
+            </div>
+        </div>
+
+        <div id="panelReqBuy" class="cmd-hidden">
+            <div class="cmd-form-row">
+                <label for="buyRole">角色名：</label>
+                <input type="text" id="buyRole" placeholder="填写你的游戏角色名">
+            </div>
+            <div class="cmd-form-row">
+                <label for="buyType">代购类型：</label>
+                <select id="buyType">
+                    <option value="代购优惠_银币">代购优惠_银币</option>
+                    <option value="代购优惠_金币">代购优惠_金币</option>
+                </select>
+            </div>
+            <div class="cmd-form-row">
+                <label for="buyNum">币数量：</label>
+                <input type="text" id="buyNum" placeholder="填写抵扣的币数量，如 4">
+            </div>
+            <div class="cmd-form-row">
+                <label for="buyRemark">备注(必填)：</label>
+                <input type="text" id="buyRemark" placeholder="必须填写找谁代购，如：圆圆大王">
             </div>
         </div>
 
@@ -960,7 +983,7 @@
     function shortName(roles) {
         const arr = String(roles || '').split(/[,，、]/).map(s => s.trim()).filter(Boolean);
         if (!arr.length) return '(未绑定角色)';
-        return arr.length === 1 ? arr[0] : arr[0] + ' 等' + arr.length + '人';
+        return arr.length === 1 ? arr[0] : arr[0] + ' 等' + arr.length + '号';
     }
     function fullRoles(roles) {
         const arr = String(roles || '').split(/[,，、]/).map(s => s.trim()).filter(Boolean);
@@ -1198,6 +1221,7 @@
     const panels = {
         panelReqCopy: document.getElementById('panelReqCopy'),
         panelReqGoods: document.getElementById('panelReqGoods'),
+        panelReqBuy: document.getElementById('panelReqBuy'),
         panelCancel: document.getElementById('panelCancel'),
         panelTakeReward: document.getElementById('panelTakeReward'),
         panelItemPrice: document.getElementById('panelItemPrice'),
@@ -1302,6 +1326,7 @@
         switch(m){
             case 'reqCopy': panels.panelReqCopy.classList.remove('cmd-hidden'); break;
             case 'reqGoods': panels.panelReqGoods.classList.remove('cmd-hidden'); break;
+            case 'reqBuy': panels.panelReqBuy.classList.remove('cmd-hidden'); break;
             case 'manageCancel': panels.panelCancel.classList.remove('cmd-hidden'); break;
             case 'manageTake': panels.panelTakeReward.classList.remove('cmd-hidden'); break;
             case 'queryItemPrice': panels.panelItemPrice.classList.remove('cmd-hidden'); break;
