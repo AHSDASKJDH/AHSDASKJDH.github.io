@@ -1271,6 +1271,19 @@
                 cmd = `道具兑换-${qq}-${role}-${item}-${num}-${coinSel}-备注(${remark||"无备注"})`;
                 break;
             }
+            case 'reqBuy':{
+                const buyRole = document.getElementById('buyRole').value.trim();
+                const buyType = document.getElementById('buyType').value;
+                const buyNum = document.getElementById('buyNum').value.trim();
+                const buyRemark = document.getElementById('buyRemark').value.trim();
+                if(!buyRole || !buyNum || !buyRemark){
+                    cmd='⚠️角色名、币数量、备注（找谁代购）均不能为空';
+                    break;
+                }
+                // 生成格式：发起委托-角色名-代购优惠_金币-数量-备注
+                cmd = `发起委托-${buyRole}-${buyType}-${buyNum}-${buyRemark}`;
+                break;
+            }
             case 'manageCancel':{
                 const cid = document.getElementById('cancelId').value.trim();
                 if(!cid){ cmd='⚠️请输入委托ID';break; }
