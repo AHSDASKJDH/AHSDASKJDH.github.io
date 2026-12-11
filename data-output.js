@@ -324,7 +324,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 0
+      "stock": 1
     },
     {
       "itemName": "2星精良巫师礼赞刻印（4）",
@@ -744,7 +744,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.002,
-      "stock": 3930
+      "stock": 1630
     },
     {
       "itemName": "玄羽披风·精良",
@@ -905,7 +905,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.5,
-      "stock": 0
+      "stock": 1
     },
     {
       "itemName": "2星精良巫师礼赞刻印（4）",
