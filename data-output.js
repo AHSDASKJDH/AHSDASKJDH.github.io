@@ -733,6 +733,13 @@ window.RANK_DATA_INLINE = {
       "stock": 6
     },
     {
+      "itemName": "灵元·火",
+      "alias": "",
+      "coinType": "银币",
+      "price": 0.5,
+      "stock": 12
+    },
+    {
       "itemName": "灵元·风",
       "alias": "",
       "coinType": "银币",
@@ -1284,6 +1291,13 @@ window.RANK_DATA_INLINE = {
       "coinType": "金币",
       "price": 0.5,
       "stock": 6
+    },
+    {
+      "itemName": "灵元·火",
+      "alias": "",
+      "coinType": "金币",
+      "price": 0.5,
+      "stock": 12
     },
     {
       "itemName": "灵元·风",
