@@ -663,16 +663,19 @@
             <select id="cmdModeSel">
                 <option value="">--请选择功能--</option>
                 <option value="queryAccount">👤账户查询（查账户/查余额） ⚠️</option>
+                <option value="queryFlowLog">📜查流水（自己最近5条） ⚠️</option>
                 <option value="reqCopy">📝求带副本·发起委托 ⚠️</option>
                 <option value="reqGoods">🎁道具兑换</option>
                 <option value="reqBuy">🛍️发起代购优惠委托 ⚠️</option>
                 <option value="manageCancel">❌取消委托 ⚠️</option>
                 <option value="manageList">📋查询委托列表 ⚠️</option>
                 <option value="manageTake">✅带别人副本·领取报酬 ⚠️</option>
+                <option value="queryDelegateHistory">📜我的委托记录（最近5条） ⚠️</option>
+                <option value="revokeDelegate">↩️撤回已接委托</option>
                 <option value="queryStock">📦查询全部道具库存 ⚠️</option>
                 <option value="queryItemPrice">🔍查单个道具定价</option>
                 <option value="querySponsor">📜查QQ赞助记录</option>
-                <option value="queryExchange">📜查QQ兑换流水</option>
+                <option value="queryExchange">📜查兑换流水（可查自己）</option>
                 <option value="queryBatch">📜查询赞助批次</option>
                 <option value="queryFlow">📊道具流向对账 ⚠️</option>
             </select>
@@ -777,7 +780,13 @@
         <div id="panelExchangeQq" class="cmd-hidden">
             <div class="cmd-form-row">
                 <label for="exQq">QQ号：</label>
-                <input type="text" id="exQq" placeholder="待查询QQ">
+                <input type="text" id="exQq" placeholder="选填，留空则查自己">
+            </div>
+        </div>
+        <div id="panelRevokeDelegate" class="cmd-hidden">
+            <div class="cmd-form-row">
+                <label for="revokeId">委托ID：</label>
+                <input type="text" id="revokeId" placeholder="要撤回的已接委托ID">
             </div>
         </div>
         <div id="panelBatchId" class="cmd-hidden">
@@ -818,7 +827,7 @@
                 <p><span class="cmd-highlight">⚠️</span>取消委托‑委托ID — 取消自己的委托，币原路返还</p>
                 <p><span class="cmd-highlight">⚠️</span>查询委托列表 — 查看全部公开待接单委托</p>
                 <p><span class="cmd-highlight">⚠️</span>领取报酬‑带队者的角色名‑委托ID — 接别人委托，获取报酬</p>
-                <p>我的委托记录 / 查委托记录 / 委托记录 — 查询自己最近5条发起的或接单的委托成交记录</p>
+                <p><span class="cmd-highlight">⚠️</span>我的委托记录 / 查委托记录 / 委托记录 — 查询自己最近5条发起的或接单的委托成交记录</p>
                 <p>撤回已接委托‑委托ID — 误接他人委托时，退回奖励、退还发起人币并重新挂回待接单</p>
                 <p>查道具价‑道具名称 — 查询道具定价</p>
                 <p><span class="cmd-highlight">⚠️</span>查库存 / 查道具 / 查询道具 / 查询库存 / 查道具库存 / 查询道具库存 — 查询全部已启用道具库存和定价</p>
@@ -826,7 +835,7 @@
                 <p><span class="cmd-highlight">⚠️</span>查兑换 / 查兑换‑QQ号 — 查询自己（不加QQ）或指定QQ最近5条兑换流水（含赞助备注）</p>
                 <p>查批次‑批次ID — 查询赞助批次详情</p>
                 <p><span class="cmd-highlight">⚠️</span>查流向‑道具名称 — 道具流向对账</p>
-                <p>道具兑换‑兑换QQ‑兑换角色名‑道具名称‑兑换数量‑币种‑备注(选填) — 执行道具兑换</p>
+                <p><span class="cmd-highlight">⚠️</span>道具兑换‑兑换QQ‑兑换角色名‑道具名称‑兑换数量‑币种‑备注(选填) — 执行道具兑换</p>
             </div>
         </div>
     </div>
@@ -1317,7 +1326,8 @@
         panelSponsorQq: document.getElementById('panelSponsorQq'),
         panelExchangeQq: document.getElementById('panelExchangeQq'),
         panelBatchId: document.getElementById('panelBatchId'),
-        panelFlowItem: document.getElementById('panelFlowItem')
+        panelFlowItem: document.getElementById('panelFlowItem'),
+        panelRevokeDelegate: document.getElementById('panelRevokeDelegate')
     };
 
     function hideAllPanels(){
@@ -1333,6 +1343,9 @@
         switch(mode){
             case 'queryAccount':
                 cmd = '查账户';
+                break;
+            case 'queryFlowLog':
+                cmd = '查流水';
                 break;
             case 'queryStock':
                 cmd = '查库存';
@@ -1369,7 +1382,6 @@
                     cmd='⚠️角色名、币数量、备注（找谁代购）均不能为空';
                     break;
                 }
-                // 生成格式：发起委托-角色名-代购优惠_金币-数量-备注
                 cmd = `发起委托-${buyRole}-${buyType}-${buyNum}-${buyRemark}`;
                 break;
             }
@@ -1386,6 +1398,15 @@
                 cmd = `领取报酬-${trole}-${tid}`;
                 break;
             }
+            case 'queryDelegateHistory':
+                cmd = '我的委托记录';
+                break;
+            case 'revokeDelegate':{
+                const rid = document.getElementById('revokeId').value.trim();
+                if(!rid){ cmd='⚠️请输入委托ID';break; }
+                cmd = `撤回已接委托-${rid}`;
+                break;
+            }
             case 'queryItemPrice':{
                 const pitem = document.getElementById('priceItemSel').value.trim();
                 if(!pitem){ cmd='⚠️请选择道具名称';break; }
@@ -1400,8 +1421,8 @@
             }
             case 'queryExchange':{
                 const eq = document.getElementById('exQq').value.trim();
-                if(!eq){ cmd='⚠️请输入QQ号';break; }
-                cmd = `查兑换-${eq}`;
+                // 不填QQ时生成“查兑换”，填了就生成“查兑换-QQ号”
+                cmd = eq ? `查兑换-${eq}` : '查兑换';
                 break;
             }
             case 'queryBatch':{
@@ -1434,6 +1455,7 @@
             case 'queryItemPrice': panels.panelItemPrice.classList.remove('cmd-hidden'); break;
             case 'querySponsor': panels.panelSponsorQq.classList.remove('cmd-hidden'); break;
             case 'queryExchange': panels.panelExchangeQq.classList.remove('cmd-hidden'); break;
+            case 'revokeDelegate': panels.panelRevokeDelegate.classList.remove('cmd-hidden'); break;
             case 'queryBatch': panels.panelBatchId.classList.remove('cmd-hidden'); break;
             case 'queryFlow': panels.panelFlowItem.classList.remove('cmd-hidden'); break;
         }
