@@ -760,14 +760,14 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 6
+      "stock": 24
     },
     {
       "itemName": "灵元·火",
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 12
+      "stock": 36
     },
     {
       "itemName": "灵元·风",
@@ -796,6 +796,13 @@ window.RANK_DATA_INLINE = {
       "coinType": "银币",
       "price": 0.005,
       "stock": 3200
+    },
+    {
+      "itemName": "空谷兰·优秀",
+      "alias": "",
+      "coinType": "银币",
+      "price": 60,
+      "stock": 1
     },
     {
       "itemName": "精良三冠魔石",
@@ -844,7 +851,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 4,
-      "stock": 5
+      "stock": 3
     },
     {
       "itemName": "纹章卷轴·帽子",
@@ -858,7 +865,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 8,
-      "stock": 0
+      "stock": 2
     },
     {
       "itemName": "纹章卷轴·衣服",
@@ -921,7 +928,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.0002,
-      "stock": 107905
+      "stock": 57905
     },
     {
       "itemName": "2星精良巫师礼赞刻印（1）",
@@ -1320,14 +1327,14 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.5,
-      "stock": 6
+      "stock": 24
     },
     {
       "itemName": "灵元·火",
       "alias": "",
       "coinType": "金币",
       "price": 0.5,
-      "stock": 12
+      "stock": 36
     },
     {
       "itemName": "灵元·风",
@@ -1344,18 +1351,25 @@ window.RANK_DATA_INLINE = {
       "stock": 3200
     },
     {
+      "itemName": "空谷兰·优秀",
+      "alias": "",
+      "coinType": "金币",
+      "price": 60,
+      "stock": 1
+    },
+    {
       "itemName": "纹章卷轴·副手",
       "alias": "",
       "coinType": "金币",
       "price": 4,
-      "stock": 5
+      "stock": 3
     },
     {
       "itemName": "纹章卷轴·武器",
       "alias": "",
       "coinType": "金币",
       "price": 8,
-      "stock": 0
+      "stock": 2
     },
     {
       "itemName": "翠玉碎片",
@@ -1390,7 +1404,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.0002,
-      "stock": 107905
+      "stock": 57905
     }
   ]
 };
