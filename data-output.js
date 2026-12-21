@@ -516,7 +516,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（4）",
@@ -530,14 +530,14 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（6）",
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（1）",
@@ -810,7 +810,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 2,
-      "stock": 2
+      "stock": 1
     },
     {
       "itemName": "3星精良虚空力量刻印（4）",
@@ -873,7 +873,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 5,
-      "stock": 4
+      "stock": 0
     },
     {
       "itemName": "卓越符文印记",
@@ -1293,7 +1293,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.5,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（4）",
@@ -1307,14 +1307,14 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.5,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（6）",
       "alias": "",
       "coinType": "金币",
       "price": 0.5,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（1）",
@@ -1587,7 +1587,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 2,
-      "stock": 2
+      "stock": 1
     },
     {
       "itemName": "3星精良虚空力量刻印（4）",
@@ -1643,7 +1643,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 5,
-      "stock": 4
+      "stock": 0
     },
     {
       "itemName": "卓越符文印记",
