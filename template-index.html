@@ -631,10 +631,9 @@
         <h2>🎁 赞助道具兑换池</h2>
         <p class="tip-text">请先选择查看的币种，点击“我要兑换”可自动跳转到底部生成指令。</p>
 
-        <div style="margin: 12px 0; display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+        <div style="margin: 12px 0; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
             <div style="display: flex; align-items: center; gap: 10px;">
                 <label for="sponsorCoinFilter" style="font-weight: bold; color: #2b5cb8;">查看币种：</label>
-                <!-- 增加 onchange 直接触发 -->
                 <select id="sponsorCoinFilter" onchange="renderSponsorItemTable()" style="padding: 6px 12px; border-radius: 6px; border: 1px solid #bcd0ee; font-size: 14px; width: 140px;">
                     <option value="">--请选择币种--</option>
                     <option value="银币">银币</option>
@@ -643,9 +642,23 @@
             </div>
 
             <label style="cursor: pointer; display: flex; align-items: center; color: #555; font-size: 14px;">
-                <!-- 增加 onchange 直接触发 -->
-                <input type="checkbox" id="hideEngravingFilter" onchange="renderSponsorItemTable()" style="width: 16px; height: 16px; margin-right: 6px; cursor: pointer;" checked>
-                隐藏刻印类道具
+                <input type="checkbox" id="filterNormal" onchange="renderSponsorItemTable()" style="width: 16px; height: 16px; margin-right: 6px; cursor: pointer;" checked>
+                显示普通道具
+            </label>
+
+            <label style="cursor: pointer; display: flex; align-items: center; color: #555; font-size: 14px;">
+                <input type="checkbox" id="filterSkyEngraving" onchange="renderSponsorItemTable()" style="width: 16px; height: 16px; margin-right: 6px; cursor: pointer;">
+                显示天空刻印(指挥/巫师/船长/虚空)
+            </label>
+
+            <label style="cursor: pointer; display: flex; align-items: center; color: #555; font-size: 14px;">
+                <input type="checkbox" id="filterIllusionEngraving" onchange="renderSponsorItemTable()" style="width: 16px; height: 16px; margin-right: 6px; cursor: pointer;">
+                显示幻境刻印(小鸡/邪神/龙巢/时空/啵咕/运动/堡垒)
+            </label>
+
+            <label style="cursor: pointer; display: flex; align-items: center; color: #555; font-size: 14px;">
+                <input type="checkbox" id="filterInStock" onchange="renderSponsorItemTable()" style="width: 16px; height: 16px; margin-right: 6px; cursor: pointer;">
+                仅显示有库存
             </label>
         </div>
 
@@ -954,6 +967,24 @@
         "2星精良指挥艺术刻印（4）":"精良指挥艺术刻印（4）.png",
         "2星精良指挥艺术刻印（5）":"精良指挥艺术刻印（5）.png",
         "2星精良指挥艺术刻印（6）":"精良指挥艺术刻印（6）.png",
+        "2星优秀小鸡印记刻印（1）":"优秀小鸡印记刻印（1）.png",
+        "2星优秀小鸡印记刻印（2）":"优秀小鸡印记刻印（2）.png",
+        "2星优秀小鸡印记刻印（3）":"优秀小鸡印记刻印（3）.png",
+        "2星优秀小鸡印记刻印（4）":"优秀小鸡印记刻印（4）.png",
+        "2星优秀小鸡印记刻印（5）":"优秀小鸡印记刻印（5）.png",
+        "2星优秀小鸡印记刻印（6）":"优秀小鸡印记刻印（6）.png",
+        "2星优秀邪神印记刻印（1）":"优秀邪神印记刻印（1）.png",
+        "2星优秀邪神印记刻印（2）":"优秀邪神印记刻印（2）.png",
+        "2星优秀邪神印记刻印（3）":"优秀邪神印记刻印（3）.png",
+        "2星优秀邪神印记刻印（4）":"优秀邪神印记刻印（4）.png",
+        "2星优秀邪神印记刻印（5）":"优秀邪神印记刻印（5）.png",
+        "2星优秀邪神印记刻印（6）":"优秀邪神印记刻印（6）.png",
+        "2星优秀龙巢印记刻印（1）":"优秀龙巢印记刻印（1）.png",
+        "2星优秀龙巢印记刻印（2）":"优秀龙巢印记刻印（2）.png",
+        "2星优秀龙巢印记刻印（3）":"优秀龙巢印记刻印（3）.png",
+        "2星优秀龙巢印记刻印（4）":"优秀龙巢印记刻印（4）.png",
+        "2星优秀龙巢印记刻印（5）":"优秀龙巢印记刻印（5）.png",
+        "2星优秀龙巢印记刻印（6）":"优秀龙巢印记刻印（6）.png",
 
         "3星优秀船长祝福刻印（1）":"优秀船长祝福刻印（1）.png",
         "3星优秀船长祝福刻印（2）":"优秀船长祝福刻印（2）.png",
@@ -1007,7 +1038,8 @@
         "灵元·土":"灵元·土.png",
         "翠玉碎片":"翠玉碎片.png",
         "魂印石":"魂印石.png",
-        "魂晶":"魂晶.png"
+        "魂晶":"魂晶.png",
+        "光明圣火·普通":"光明圣火·普通.png"
     };
 
     const BOARDS = [
@@ -1151,34 +1183,64 @@
         return '<div class="chart-box">'+svg+'</div>';
     }
 
+    function isSkyEngraving(name) {
+        return name.includes('刻印') && ['指挥', '巫师', '船长', '虚空'].some(k => name.includes(k));
+    }
+
+    function isIllusionEngraving(name) {
+        return name.includes('刻印') && ['小鸡', '邪神', '龙巢', '时空', '啵咕', '运动', '堡垒'].some(k => name.includes(k));
+    }
+
     function renderSponsorItemTable(){
         const wrapDom = document.getElementById("sponsorItemTableWrap");
         const filterSel = document.getElementById("sponsorCoinFilter");
-        const hideEngravingChk = document.getElementById("hideEngravingFilter");
         if(!wrapDom) return;
 
-        // 获取当前选中的币种
         const filterCoin = filterSel ? filterSel.value : '';
 
-        // 如果没选币种，直接显示提示，不渲染表格
         if (!filterCoin) {
             wrapDom.innerHTML = '<div class="board-empty">请先在上方选择要查看的币种（银币/金币）</div>';
             return;
         }
 
-        const hideEngraving = hideEngravingChk ? hideEngravingChk.checked : true;
+        const showNormal = document.getElementById("filterNormal")?.checked ?? true;
+        const showSky = document.getElementById("filterSkyEngraving")?.checked ?? false;
+        const showIllusion = document.getElementById("filterIllusionEngraving")?.checked ?? false;
+        const onlyInStock = document.getElementById("filterInStock")?.checked ?? false;
+
+        // 如果三种类型都没勾选，直接提示
+        if (!showNormal && !showSky && !showIllusion) {
+            wrapDom.innerHTML = '<div class="board-empty">请至少勾选一种显示类型（普通道具/天空刻印/幻境刻印）</div>';
+            return;
+        }
 
         const itemList = (RANK_DATA_INLINE && Array.isArray(RANK_DATA_INLINE.sponsorItems)) ? RANK_DATA_INLINE.sponsorItems : [];
 
-        // 1. 根据币种过滤
-        let filteredList = itemList.filter(it => it.coinType === filterCoin);
+        let filteredList = itemList.filter(it => {
+            if (it.coinType !== filterCoin) return false;
 
-        // 2. 根据是否隐藏刻印再次过滤 (👇 这里加上了 (it.itemName || '') 的保护，防止报错)
-        if (hideEngraving) {
-            filteredList = filteredList.filter(it => !(it.itemName || '').includes('刻印'));
-        }
+            const name = it.itemName || '';
+            const isEng = name.includes('刻印');
 
-        if(filteredList.length === 0){
+            if (!isEng) {
+                if (!showNormal) return false;
+            } else if (isSkyEngraving(name)) {
+                if (!showSky) return false;
+            } else if (isIllusionEngraving(name)) {
+                if (!showIllusion) return false;
+            } else {
+                // 兜底：如果有未归类的刻印，默认按幻境处理也行，这里默认不展示
+                return false;
+            }
+
+            if (onlyInStock && (Number(it.stock) || 0) <= 0) {
+                return false;
+            }
+
+            return true;
+        });
+
+        if (filteredList.length === 0) {
             wrapDom.innerHTML = '<div class="board-empty">暂无符合条件的赞助道具数据</div>';
             return;
         }
@@ -1285,10 +1347,7 @@
             if (filterSel) {
                 filterSel.addEventListener('change', renderSponsorItemTable);
             }
-            const hideEngravingChk = document.getElementById('hideEngravingFilter');
-            if (hideEngravingChk) {
-                hideEngravingChk.addEventListener('change', renderSponsorItemTable);
-            }
+            
             state.diamond = buildRank({rows: RANK_DATA_INLINE.diamond.rows || []});
             state.silver = buildRank({rows: RANK_DATA_INLINE.silver.rows || []});
             state.gold = buildRank({rows: RANK_DATA_INLINE.gold.rows || []});

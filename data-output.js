@@ -372,6 +372,132 @@ window.RANK_DATA_INLINE = {
   },
   "sponsorItems": [
     {
+      "itemName": "2星优秀小鸡印记刻印（1）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（2）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（3）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 3,
+      "stock": 2
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（4）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（5）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（6）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（1）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（2）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（3）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（4）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（5）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 1
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（6）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（1）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（2）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（3）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（4）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（5）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 2
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（6）",
+      "alias": "",
+      "coinType": "银币",
+      "price": 2,
+      "stock": 0
+    },
+    {
       "itemName": "2星精良巫师礼赞刻印（1）",
       "alias": "",
       "coinType": "银币",
@@ -502,7 +628,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 0
+      "stock": 1
     },
     {
       "itemName": "2星精良虚空力量刻印（2）",
@@ -722,6 +848,13 @@ window.RANK_DATA_INLINE = {
       "stock": 15
     },
     {
+      "itemName": "光明圣火·普通",
+      "alias": "",
+      "coinType": "银币",
+      "price": 15,
+      "stock": 1
+    },
+    {
       "itemName": "凌寒梅·普通",
       "alias": "",
       "coinType": "银币",
@@ -813,6 +946,13 @@ window.RANK_DATA_INLINE = {
       "stock": 3
     },
     {
+      "itemName": "洞察",
+      "alias": "",
+      "coinType": "银币",
+      "price": 10,
+      "stock": 0
+    },
+    {
       "itemName": "灵元·土",
       "alias": "",
       "coinType": "银币",
@@ -852,7 +992,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.005,
-      "stock": 3200
+      "stock": 0
     },
     {
       "itemName": "空谷兰·优秀",
@@ -984,7 +1124,7 @@ window.RANK_DATA_INLINE = {
       "itemName": "驱散",
       "alias": "",
       "coinType": "银币",
-      "price": 15,
+      "price": 10,
       "stock": 1
     },
     {
@@ -1007,6 +1147,132 @@ window.RANK_DATA_INLINE = {
       "coinType": "银币",
       "price": 0.0002,
       "stock": 57905
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（1）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（2）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（3）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 3,
+      "stock": 2
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（4）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（5）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀小鸡印记刻印（6）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 3,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（1）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（2）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（3）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（4）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（5）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 1
+    },
+    {
+      "itemName": "2星优秀邪神印记刻印（6）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（1）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（2）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（3）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（4）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（5）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 2
+    },
+    {
+      "itemName": "2星优秀龙巢印记刻印（6）",
+      "alias": "",
+      "coinType": "金币",
+      "price": 2,
+      "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（1）",
@@ -1139,7 +1405,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.5,
-      "stock": 0
+      "stock": 1
     },
     {
       "itemName": "2星精良虚空力量刻印（2）",
@@ -1352,6 +1618,13 @@ window.RANK_DATA_INLINE = {
       "stock": 15
     },
     {
+      "itemName": "光明圣火·普通",
+      "alias": "",
+      "coinType": "金币",
+      "price": 15,
+      "stock": 1
+    },
+    {
       "itemName": "凌寒梅·普通",
       "alias": "",
       "coinType": "金币",
@@ -1422,6 +1695,13 @@ window.RANK_DATA_INLINE = {
       "stock": 3
     },
     {
+      "itemName": "洞察",
+      "alias": "",
+      "coinType": "金币",
+      "price": 10,
+      "stock": 0
+    },
+    {
       "itemName": "灵元·土",
       "alias": "",
       "coinType": "金币",
@@ -1447,7 +1727,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.005,
-      "stock": 3200
+      "stock": 0
     },
     {
       "itemName": "空谷兰·优秀",
@@ -1502,7 +1782,7 @@ window.RANK_DATA_INLINE = {
       "itemName": "驱散",
       "alias": "",
       "coinType": "金币",
-      "price": 15,
+      "price": 10,
       "stock": 1
     },
     {
