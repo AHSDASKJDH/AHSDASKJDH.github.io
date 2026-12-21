@@ -398,7 +398,7 @@
         <a href="#sponsorItemPool">🎁赞助道具池</a>
         <a href="#cmdBuilder">🔧指令生成器</a>
 
-        <a href="#chapter6">⚖️统一规则</a>
+        <a href="#databaseQuery">📊查询数据库</a>
 
     </div>
 </div>
@@ -855,9 +855,54 @@
     </div>
 
 
+    <div class="section" id="databaseQuery">
+        <h2>📊 查询数据库（在线表格）</h2>
+        <p class="tip-text">
+            所有流水与记录均已导出至腾讯在线文档，点击下方链接打开表格，在表格内使用筛选功能按自己的 QQ 号查询。
+        </p>
 
+        <div class="exchange-table-wrap">
+            <table class="exchange-table">
+                <thead>
+                <tr>
+                    <th>记录类型</th>
+                    <th>说明</th>
+                    <th>操作</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><strong>所有人各币种流水记录</strong></td>
+                    <td style="text-align:left;">包含全部 QQ 的银币 / 金币 / 钻石币变动明细</td>
+                    <td>
+                        <a class="detail-btn"
+                           href="https://docs.qq.com/sheet/DTUVWc0Vqa2V4bXRz?tab=BB08J2"
+                           target="_blank" rel="noopener"
+                           style="text-decoration:none;display:inline-block;">📄 打开表格</a>
+                        <button class="detail-btn" style="margin-left:6px;"
+                                onclick="copyLink('https://docs.qq.com/sheet/DTUVWc0Vqa2V4bXRz?tab=BB08J2')">📋 复制链接</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>所有人发起/承接委托记录与代购优惠记录</strong></td>
+                    <td style="text-align:left;">委托成交与代购优惠明细</td>
+                    <td><span style="color:#8a97ad;font-size:13px;">敬请期待</span></td>
+                </tr>
+                <tr>
+                    <td><strong>所有人兑换赞助池道具记录</strong></td>
+                    <td style="text-align:left;">赞助道具兑换出库明细</td>
+                    <td><span style="color:#8a97ad;font-size:13px;">敬请期待</span></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="tip-text" style="font-size:13px;color:#8a97ad;margin-top:8px;">
+            提示：打开表格后，点击表头筛选按钮，搜索或勾选自己的 QQ 号即可查看个人记录；后续新增表格会继续在这里补充。
+        </p>
+    </div>
     <div class="section" id="chapter6">
-        <h2>六、统一使用规则</h2>
+        <h2>五、统一使用规则</h2>
         <p class="tip-text warn-text">1. 翻斗金币、翻斗银币、翻斗钻币仅限翻斗花园公会内部使用；<strong>严禁私自提现、折现、买卖、互相转赠</strong>。</p>
         <p class="tip-text warn-text">2. 禁止自刷、互相串通刷币值等违规行为；一经查实，公会管理有权扣除、收回对应翻斗币。</p>
         <p class="tip-text">3. 本套规则最终解释权归翻斗花园公会管理组所有。</p>
@@ -1347,7 +1392,7 @@
             if (filterSel) {
                 filterSel.addEventListener('change', renderSponsorItemTable);
             }
-            
+
             state.diamond = buildRank({rows: RANK_DATA_INLINE.diamond.rows || []});
             state.silver = buildRank({rows: RANK_DATA_INLINE.silver.rows || []});
             state.gold = buildRank({rows: RANK_DATA_INLINE.gold.rows || []});
@@ -1396,7 +1441,15 @@
         panelFlowItem: document.getElementById('panelFlowItem'),
         panelRevokeDelegate: document.getElementById('panelRevokeDelegate')
     };
-
+    function copyLink(url) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url)
+                .then(() => alert('✅ 表格链接已复制到剪贴板'))
+                .catch(() => alert('❌ 复制失败，请手动复制：\n' + url));
+        } else {
+            alert('表格链接：\n' + url);
+        }
+    }
     function hideAllPanels(){
         for(let k in panels){
             panels[k].classList.add('cmd-hidden');
