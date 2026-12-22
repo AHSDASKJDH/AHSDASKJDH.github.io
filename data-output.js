@@ -390,7 +390,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 3,
-      "stock": 2
+      "stock": 0
     },
     {
       "itemName": "2星优秀小鸡印记刻印（4）",
@@ -446,7 +446,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 2,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星优秀邪神印记刻印（6）",
@@ -488,7 +488,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 2,
-      "stock": 2
+      "stock": 1
     },
     {
       "itemName": "2星优秀龙巢印记刻印（6）",
@@ -501,168 +501,168 @@ window.RANK_DATA_INLINE = {
       "itemName": "2星精良巫师礼赞刻印（1）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（2）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 1
     },
     {
       "itemName": "2星精良巫师礼赞刻印（3）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（4）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 1
     },
     {
       "itemName": "2星精良巫师礼赞刻印（5）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（6）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（1）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（2）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（3）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（4）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（5）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（6）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（1）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（2）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（3）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（4）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（5）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（6）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（1）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 1
     },
     {
       "itemName": "2星精良虚空力量刻印（2）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（3）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（4）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（5）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（6）",
       "alias": "",
       "coinType": "银币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
@@ -1048,7 +1048,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 4,
-      "stock": 3
+      "stock": 1
     },
     {
       "itemName": "纹章卷轴·帽子",
@@ -1118,7 +1118,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 7,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "驱散",
@@ -1167,7 +1167,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 3,
-      "stock": 2
+      "stock": 0
     },
     {
       "itemName": "2星优秀小鸡印记刻印（4）",
@@ -1223,7 +1223,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 2,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星优秀邪神印记刻印（6）",
@@ -1265,7 +1265,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 2,
-      "stock": 2
+      "stock": 1
     },
     {
       "itemName": "2星优秀龙巢印记刻印（6）",
@@ -1278,168 +1278,168 @@ window.RANK_DATA_INLINE = {
       "itemName": "2星精良巫师礼赞刻印（1）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（2）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 1
     },
     {
       "itemName": "2星精良巫师礼赞刻印（3）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（4）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 1
     },
     {
       "itemName": "2星精良巫师礼赞刻印（5）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良巫师礼赞刻印（6）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（1）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（2）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（3）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（4）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（5）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良指挥艺术刻印（6）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（1）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（2）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（3）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（4）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（5）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良船长祝福刻印（6）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（1）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 1
     },
     {
       "itemName": "2星精良虚空力量刻印（2）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（3）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（4）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（5）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（6）",
       "alias": "",
       "coinType": "金币",
-      "price": 0.5,
+      "price": 1,
       "stock": 0
     },
     {
@@ -1741,7 +1741,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 4,
-      "stock": 3
+      "stock": 1
     },
     {
       "itemName": "纹章卷轴·武器",
@@ -1776,7 +1776,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 7,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "驱散",
