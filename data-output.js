@@ -855,6 +855,13 @@ window.RANK_DATA_INLINE = {
       "stock": 1
     },
     {
+      "itemName": "冰蓝之翼",
+      "alias": "",
+      "coinType": "银币",
+      "price": 5,
+      "stock": 1
+    },
+    {
       "itemName": "凌寒梅·普通",
       "alias": "",
       "coinType": "银币",
@@ -1622,6 +1629,13 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 15,
+      "stock": 1
+    },
+    {
+      "itemName": "冰蓝之翼",
+      "alias": "",
+      "coinType": "金币",
+      "price": 5,
       "stock": 1
     },
     {
