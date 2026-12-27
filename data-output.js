@@ -649,7 +649,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 1,
-      "stock": 0
+      "stock": 1
     },
     {
       "itemName": "2星精良虚空力量刻印（5）",
@@ -663,7 +663,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 1,
-      "stock": 1
+      "stock": 2
     },
     {
       "itemName": "3星精良巫师礼赞刻印（1）",
@@ -859,7 +859,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 5,
-      "stock": 1
+      "stock": 2
     },
     {
       "itemName": "凌寒梅·普通",
@@ -1433,7 +1433,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 1,
-      "stock": 0
+      "stock": 1
     },
     {
       "itemName": "2星精良虚空力量刻印（5）",
@@ -1447,7 +1447,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 1,
-      "stock": 1
+      "stock": 2
     },
     {
       "itemName": "3星精良巫师礼赞刻印（1）",
@@ -1636,7 +1636,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 5,
-      "stock": 1
+      "stock": 2
     },
     {
       "itemName": "凌寒梅·普通",
