@@ -649,14 +649,14 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 1,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（5）",
       "alias": "",
       "coinType": "银币",
       "price": 1,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（6）",
@@ -901,7 +901,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 5,
-      "stock": 2
+      "stock": 1
     },
     {
       "itemName": "寒冰宝珠·精良",
@@ -1433,14 +1433,14 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 1,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（5）",
       "alias": "",
       "coinType": "金币",
       "price": 1,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "2星精良虚空力量刻印（6）",
@@ -1678,7 +1678,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 5,
-      "stock": 2
+      "stock": 1
     },
     {
       "itemName": "巴罗夫的盾牌",
