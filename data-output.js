@@ -516,7 +516,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 1,
-      "stock": 0
+      "stock": 1
     },
     {
       "itemName": "2星精良巫师礼赞刻印（4）",
@@ -845,7 +845,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.8,
-      "stock": 15
+      "stock": 13
     },
     {
       "itemName": "光明圣火·普通",
@@ -1013,7 +1013,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 110
+      "stock": 106
     },
     {
       "itemName": "精良二圣魔石",
@@ -1069,7 +1069,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 8,
-      "stock": 2
+      "stock": 4
     },
     {
       "itemName": "纹章卷轴·衣服",
@@ -1146,7 +1146,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.0003,
-      "stock": 76000
+      "stock": 51334
     },
     {
       "itemName": "魔玉晶石",
@@ -1300,7 +1300,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 1,
-      "stock": 0
+      "stock": 1
     },
     {
       "itemName": "2星精良巫师礼赞刻印（4）",
@@ -1622,7 +1622,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.8,
-      "stock": 15
+      "stock": 13
     },
     {
       "itemName": "光明圣火·普通",
@@ -1762,7 +1762,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 8,
-      "stock": 2
+      "stock": 4
     },
     {
       "itemName": "翠玉碎片",
@@ -1811,7 +1811,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.0003,
-      "stock": 76000
+      "stock": 51334
     },
     {
       "itemName": "魔玉晶石",
