@@ -873,7 +873,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 20,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "卓越灵魂印记碎片",
@@ -929,7 +929,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.03,
-      "stock": 1384
+      "stock": 884
     },
     {
       "itemName": "普通的灵魂碎片",
@@ -964,7 +964,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 84
+      "stock": 82
     },
     {
       "itemName": "灵元·火",
@@ -985,7 +985,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.002,
-      "stock": 22701
+      "stock": 6601
     },
     {
       "itemName": "玄羽披风·精良",
@@ -1013,7 +1013,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.5,
-      "stock": 106
+      "stock": 100
     },
     {
       "itemName": "精良二圣魔石",
@@ -1055,7 +1055,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 4,
-      "stock": 1
+      "stock": 4
     },
     {
       "itemName": "纹章卷轴·帽子",
@@ -1139,7 +1139,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.002,
-      "stock": 0
+      "stock": 41650
     },
     {
       "itemName": "魂晶",
@@ -1153,7 +1153,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "银币",
       "price": 0.0002,
-      "stock": 57905
+      "stock": 0
     },
     {
       "itemName": "2星优秀小鸡印记刻印（1）",
@@ -1650,7 +1650,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 20,
-      "stock": 1
+      "stock": 0
     },
     {
       "itemName": "卓越灵魂印记碎片",
@@ -1692,7 +1692,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.03,
-      "stock": 1384
+      "stock": 884
     },
     {
       "itemName": "暗夜之刃·精良",
@@ -1720,7 +1720,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.5,
-      "stock": 84
+      "stock": 82
     },
     {
       "itemName": "灵元·火",
@@ -1755,7 +1755,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 4,
-      "stock": 1
+      "stock": 4
     },
     {
       "itemName": "纹章卷轴·武器",
@@ -1804,7 +1804,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.002,
-      "stock": 0
+      "stock": 41650
     },
     {
       "itemName": "魂晶",
@@ -1818,7 +1818,7 @@ window.RANK_DATA_INLINE = {
       "alias": "",
       "coinType": "金币",
       "price": 0.0002,
-      "stock": 57905
+      "stock": 0
     }
   ]
 };
